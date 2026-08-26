@@ -7,9 +7,9 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'uk-blue': '#003d82',
-        'uk-blue-dark': '#002d5c',
-        'uk-blue-light': '#0052a3',
+        'uk-blue': '#0033A0',
+        'uk-blue-dark': '#00266b',
+        'uk-blue-light': '#1a4fc0',
       },
       fontFamily: {
         sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', '"Noto Sans"', 'sans-serif'],

@@ -27,25 +27,31 @@ export default function Home() {
               Serving Kentucky
             </p>
             <p className="text-lg md:text-xl mb-12 text-gray-200 max-w-2xl">
-              Representing the highest quality electrical product manufacturers, delivering solutions to distributors across Kentucky and Southern Indiana for over 17 years.
+              Representing the highest quality electrical product manufacturers, delivering solutions to distributors across Kentucky and Southern Indiana for over 20 years.
             </p>
 
             {/* NEMRA Badge */}
             <div className="mb-12 flex items-center space-x-3">
-              <div className="bg-white bg-opacity-20 backdrop-blur px-4 py-2 rounded-lg">
-                <p className="text-sm font-semibold">NEMRA Member</p>
+              <div className="bg-white rounded-lg px-4 py-2 flex items-center justify-center">
+                <img
+                  src="/logos/nemra.png"
+                  alt="NEMRA Member"
+                  className="h-8 w-auto"
+                  onError={(e) => { e.target.style.display = 'none'; e.target.nextSibling.style.display = 'block' }}
+                />
+                <p className="hidden text-sm font-semibold text-uk-blue">NEMRA Member</p>
               </div>
               <div className="bg-white bg-opacity-20 backdrop-blur px-4 py-2 rounded-lg">
-                <p className="text-sm font-semibold">17 Years Experience</p>
+                <p className="text-sm font-semibold">20 Years Experience</p>
               </div>
             </div>
 
             {/* Primary CTA */}
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact" className="btn-primary bg-white text-uk-blue hover:bg-gray-100 text-center">
-                Contact Chris (Inside Sales)
+                Contact Us
               </Link>
-              <Link href="/line-card" className="btn-secondary border-white text-white hover:bg-white hover:text-uk-blue text-center">
+              <Link href="/line-card" className="btn-secondary-inverse text-center">
                 View Line Card
               </Link>
             </div>

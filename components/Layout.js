@@ -7,15 +7,23 @@ export default function Layout({ children }) {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       {/* Header */}
-      <header className="bg-uk-blue text-white sticky top-0 z-50 shadow-md">
-        <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-          <Link href="/" className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-white rounded-lg flex items-center justify-center">
-              <svg className="w-8 h-8 text-uk-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
+      <header className="bg-uk-blue text-white sticky top-0 z-50 shadow-md print:hidden">
+        <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+          <Link href="/" className="flex items-center">
+            <img
+              src="/logo.svg"
+              alt="Harrison Sales Company"
+              className="h-12 w-auto"
+              onError={(e) => { e.target.style.display = 'none'; e.target.nextSibling.style.display = 'flex' }}
+            />
+            <div className="hidden items-center space-x-3">
+              <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg className="w-7 h-7 text-uk-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <span className="text-lg font-bold leading-tight">HARRISON<br/>SALES COMPANY</span>
             </div>
-            <span className="text-xl font-bold">HARRISON SALES</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -54,12 +62,12 @@ export default function Layout({ children }) {
       </main>
 
       {/* Footer */}
-      <footer className="bg-uk-blue text-white mt-16">
+      <footer className="bg-uk-blue text-white mt-16 print:hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>
               <h3 className="font-bold text-lg mb-4">Harrison Sales Company</h3>
-              <p className="text-gray-100">Electrical manufacturers representatives serving Kentucky and Southern Indiana since 2007.</p>
+              <p className="text-gray-100">Electrical manufacturers representatives serving Kentucky and Southern Indiana.</p>
             </div>
             <div>
               <h3 className="font-bold text-lg mb-4">Service Area</h3>
@@ -69,8 +77,7 @@ export default function Layout({ children }) {
               <h3 className="font-bold text-lg mb-4">Contact</h3>
               <p className="text-gray-100">
                 Chris McCarthy (Inside): 859-550-1980<br/>
-                Dale Harrison (Outside): 859-509-6671<br/>
-                Phone: 859-509-6671
+                Dale Harrison (Outside): 859-509-6671
               </p>
             </div>
           </div>
