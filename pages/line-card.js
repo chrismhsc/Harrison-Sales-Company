@@ -65,13 +65,13 @@ const manufacturers = [
     prepaid: '$1,000 Prepaid'
   },
   {
-    name: 'PECO (Producto Electric Group)',
+    name: 'PECO (Producto Electric Corp)',
     logo: '/logos/peco.png',
     website: 'https://www.peco-electric.com',
     products: 'Explosion proof fittings, nipples/couplings/elbows, connectors, PVC elbows',
     usaMade: false,
     minOrder: '$200 Min Order',
-    prepaid: '$1,200 Freight Allowed'
+    prepaid: '$1,200 Prepaid'
   },
   {
     name: 'Teddico (BWF)',
