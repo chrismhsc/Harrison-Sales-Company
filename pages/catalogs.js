@@ -30,6 +30,11 @@ const catalogsByMfg = {
   'M & W Electric': [
     { title: 'M & W Electric Catalog', file: 'MW Electric Catalog.pdf' }
   ],
+  'PECO': [
+    { title: 'PECO Product Catalog 2027', file: 'PECO-Product-Catalog-2027.pdf' },
+    { title: 'PECO Cable Supports Sell Sheet 2027', file: 'PECO-Cable-Supports-Sell-Sheet-2027.pdf' },
+    { title: 'PECO Rigid Long Elbows', file: 'Rigid-Long-Elbows.pdf' },
+  ],
   'Teddico (BWF)': [
     { title: 'Teddico Elbows, Nipples & Couplings', file: 'Teddico Elbows Nipples Couplings.pdf' },
     { title: 'Teddico Weatherproof Products', file: 'Teddico Weatherproof Products Catalog.pdf' },
