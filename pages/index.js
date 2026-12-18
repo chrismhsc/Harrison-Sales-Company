@@ -27,7 +27,7 @@ export default function Home() {
               Serving Kentucky
             </p>
             <p className="text-lg md:text-xl mb-12 text-gray-200 max-w-2xl">
-              Representing the highest quality electrical product manufacturers, delivering solutions to distributors across Kentucky and Southern Indiana for over 20 years.
+              Representing the highest quality electrical product manufacturers, delivering solutions to distributors across Kentucky and Southern Indiana for over 35 years.
             </p>
 
             {/* NEMRA Badge */}
