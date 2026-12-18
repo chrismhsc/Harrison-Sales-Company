@@ -36,6 +36,15 @@ const manufacturers = [
     usaMade: true,
     minOrder: '$100 Min Order',
     prepaid: '$1,500 Prepaid'
+  }, 
+  {
+    name: 'Earthtronics',
+    logo: '/logos/earthtronics.png',
+    website: 'https://www.earthtronics.com',
+    products: 'LED light fixtures, LED lamps, LED panels',
+    usaMade: false,
+    minOrder: 'No Min Order',
+    prepaid: '$750 Prepaid Lamps / $1,500 Prepaid Fixtures'
   },
   {
     name: 'Electric Avenue',
