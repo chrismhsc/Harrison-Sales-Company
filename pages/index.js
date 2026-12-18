@@ -42,7 +42,7 @@ export default function Home() {
                 <p className="hidden text-sm font-semibold text-uk-blue">NEMRA Member</p>
               </div>
               <div className="bg-white bg-opacity-20 backdrop-blur px-4 py-2 rounded-lg">
-                <p className="text-sm font-semibold">20 Years Experience</p>
+                <p className="text-sm font-semibold">35 Years Experience</p>
               </div>
             </div>
 
