@@ -20,6 +20,9 @@ const catalogsByMfg = {
   ],
   'Anamet Electrical': [
     { title: 'Anamet Sealtite Catalog 2025', file: 'Anamet-Catalog.pdf' }
+  ],  
+  'Earthtronics': [
+    { title: 'Earthtronics Catalog', file: 'Earthtronics_Catalog.pdf' },
   ],
   'Electric Avenue': [
     { title: 'Electric Avenue EV Charger Catalog', file: 'Electric Avenue Catalog.pdf' }
@@ -107,6 +110,7 @@ export default function Catalogs() {
     'use2-rhh-rhw2-copper.pdf': '1qHKpby1Q2PorGvx6JNm8Gsz3WeN28GMU',
     'Advance Digital Cable Catalog.pdf': '1kgiRS8Q_GU1pKVGJAu1axh74sfA2OjdO',
     'Anamet-Catalog.pdf': '1J8Krc-9iIqj9JK8ohXFJ8vSFjLgsBbRL',
+      'Earthtronics_Catalog.pdf': '1EFjc1Dyl8X-hIo5QBfwUG4dWd4R6UFw5',
     'Electric Avenue Catalog.pdf': '1f48QfiXO5VMh8AB8-xT6lyVoAgHjm9Oc',
     'Ideal Industries Catalog.pdf': '1kbDNeFtZcjIXPRudjthV7DUARElQSB5I',
       'PECO-Product-Catalog-2027.pdf': '16JTdjbnix1N4t6s_sKiIci-cZTJ_MDe1',
