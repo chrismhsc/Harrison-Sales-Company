@@ -78,7 +78,7 @@ const manufacturers = [
     logo: '/logos/peco.png',
     website: 'https://www.peco-electric.com',
     products: 'Explosion proof fittings, nipples/couplings/elbows, connectors, PVC elbows',
-    usaMade: true,
+    usaMade: false,
     minOrder: '$200 Min Order',
     prepaid: '$1,200 Prepaid'
   },
