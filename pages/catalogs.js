@@ -36,7 +36,8 @@ const catalogsByMfg = {
   'PECO': [
     { title: 'PECO Product Catalog 2027', file: 'PECO-Product-Catalog-2027.pdf' },
     { title: 'PECO Cable Supports Sell Sheet 2027', file: 'PECO-Cable-Supports-Sell-Sheet-2027.pdf' },
-    { title: 'PECO Rigid Long Elbows', file: 'Rigid-Long-Elbows.pdf' },
+    { title: 'PECO Rigid Long Elbows', file: 'Rigid-Long-Elbows.pdf' }, 
+    { title: 'PECO Hazardous Location Brochure', file: 'PECO-Hazardous-Location-Brochure.pdf' },
   ],
   'Teddico (BWF)': [
     { title: 'Teddico Elbows, Nipples & Couplings', file: 'Teddico Elbows Nipples Couplings.pdf' },
@@ -115,7 +116,8 @@ export default function Catalogs() {
     'Ideal Industries Catalog.pdf': '1kbDNeFtZcjIXPRudjthV7DUARElQSB5I',
       'PECO-Product-Catalog-2027.pdf': '16JTdjbnix1N4t6s_sKiIci-cZTJ_MDe1',
   'PECO-Cable-Supports-Sell-Sheet-2027.pdf': '1yHpo2RCFUYX2ZoOtE7dwvcxhbBUGl1ix',
-  'Rigid-Long-Elbows.pdf': '1hc-Qdt2V51k9o0ycTK6OzHs_CcyhmpcV',
+  'Rigid-Long-Elbows.pdf': '1hc-Qdt2V51k9o0ycTK6OzHs_CcyhmpcV', 
+    'PECO-Hazardous-Location-Brochure.pdf': '1rDV1L_wQJCUzCNyXS0QpFWKTtvz5CZyQ',
     'MW Electric Catalog.pdf': '1WWPevIaEIszqWzd_y_rdiMG3xCO1Nz5m',
     'Teddico Elbows Nipples Couplings.pdf': '1RmBqifjx7zNQwqn5nOfYv8qEsAHGM_qF',
     'Teddico Weatherproof Products Catalog.pdf': '1DypcGM2blcXcRL6lMZ3X-zq7RkASI6kV',
